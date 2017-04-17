@@ -1,8 +1,9 @@
 Welcome to the RED-with-In-and-Out-RIO-queue-discipline wiki!
 
 # Project Overview
-*Project: Implementation of RIO in ns3
-*Students: Varsha D, Matthew George  Kallarackal, Anjan Kumar.
+**Project**: Implementation of RIO in ns3
+
+**Students**: Varsha D, Matthew George  Kallarackal, Anjan Kumar.
 
 # Overview of RED with In and Out
 
