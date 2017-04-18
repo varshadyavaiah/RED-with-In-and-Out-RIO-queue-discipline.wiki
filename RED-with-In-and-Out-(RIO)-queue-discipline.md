@@ -53,16 +53,13 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
  * Finished Implementation of the rio-queue-disc.cc file
  
- * Met mentors to make changes to InOrout method.
-
- * Failed trying to set DSCP type in test suite
-  
- 
 ### Week 7 (10 April to 18th April)
 
- * To classify as In or Out, tried using avg method suggested in the paper
+ * Met mentors to make changes to InOrout method.
 
- * Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper. 
+ * Tried to classify as In or Out using avg method as suggested in the paper
+
+* Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper. 
 
  * Implemented In or Out method using DSCP
 
@@ -73,6 +70,13 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
  * Added rio-example.cc, an example file
 
  * Added rio.rst
+
+ * Tried to set DSCP type in packet header in test suite (Not working)
+
+ * Tried to enable ECN for IN packets in test suite (Not working)
+
+
+
 
 
 
