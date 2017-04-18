@@ -52,12 +52,20 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 ### Week 5 (27th March to 2nd April)
 
 
-
 ### Week 6 (3rd April to 9th April)
 
 ### Week 7 (10 April to 16th April)
 
-  
+added rio-test-suite 
+
+met mentors to prepare plan to implement InOrout method.
+
+Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
+
+Implemented In or Out method.
+
+
+
 
 
 
