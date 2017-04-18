@@ -15,7 +15,7 @@ Welcome to the RED-with-In-and-Out-RIO-queue-discipline wiki!
 6.**About Us** : All three are pursuing B.Tech in Computer Science from National Institute of Technology Karnataka, Surathkal, India.
 ## Overview of RED with In and Out
 
-RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two different RED algorithms are run on each type of the packet with different set of parameters. The parameters are set in such a way that in times of congestion Out packets are favored over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to decide whether a packet as In or Out. 
+RED with In and Out or simply "RIO" is an active queue management technique in which packets are categorized into In or Out packets and two RED algorithms with different parameters are run on each type of the packet. The parameters are set in such a way that in times of congestion Out packets are favoured over In packets for dropping. A Differentiated Services Code Point (DSCP) is used to decide whether a packet as In or Out. 
 
 ## Weekly Progress
 
@@ -44,25 +44,39 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
  Went through the ns-3 implementation of RED
 
  Added header file rio-queue-disc.h
-
- Added rio-queue-disc.cc   
-
- variables that are specific to RIO are added in the header file.
+ 
+ Variables that are specific to RIO are added in the header file.
 
 ### Week 5 (27th March to 2nd April)
-
+ 
+ Started Implementing the ns-3 RIO code(rio-queue-disc.cc)
+ 
+ Met with Mentor to clear related doubts.
+ 
+ To classify as In or Out, tried using avg method suggested.
 
 ### Week 6 (3rd April to 9th April)
 
-### Week 7 (10 April to 16th April)
+ Finished Implementation of the rio-queue-disc.cc file
+ 
+ Met mentors to make changes to InOrout method.
 
-added rio-test-suite 
+ Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
 
-met mentors to prepare plan to implement InOrout method.
+ 
+### Week 7 (10 April to 18th April)
 
-Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
+Implemented In or Out method using DSCP
 
-Implemented In or Out method.
+Cleaned up the code, cleared some bugs.
+
+Added rio-test-suite, with 4 test cases 
+
+Added rio-example.cc, an example file
+
+Added rio.rst
+
+
 
 
 
