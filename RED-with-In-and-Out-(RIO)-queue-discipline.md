@@ -21,8 +21,8 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
 ### Week 1 (27th February to 5th March)
 
- Went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
-)) and made a document summarizing it.
+*  Went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
+* )) and made a document summarizing it.
 
 ### Week 2 (6th March to 12th March)
 
