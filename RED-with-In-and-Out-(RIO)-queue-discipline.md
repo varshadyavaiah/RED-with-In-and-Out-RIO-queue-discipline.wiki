@@ -21,60 +21,59 @@ RED with In and Out or simply "RIO" is an active queue management technique in w
 
 ### Week 1 (27th February to 5th March)
 
-*  Went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00
-* )) and made a document summarizing it.
+*  Went through the Internet draft  "An Approach to Service Allocation in the Internet"([pdf](https://tools.ietf.org/html/draft-clark-diff-svc-alloc-00 )) and made a document summarizing it.
 
 ### Week 2 (6th March to 12th March)
 
- Installed ns2.
- 
- Went through the ns-2 Implementation of RED
+ * Installed ns2.
+
+ *  Went through the ns-2 Implementation of RED
  
 ### Week 3 (13th March to 19th March)
- Read the paper "Explicit Allocation of Best-Effort Packet Delivery Service" by D. Clark, the author of the Internet Draft
+ * Read the paper "Explicit Allocation of Best-Effort Packet Delivery Service" by D. Clark, the author of the Internet Draft
  
- Made a document from the above paper specific to the RIO algorithm including the pseudo code and shared with the mentor
+ * Made a document from the above paper specific to the RIO algorithm including the pseudo code and shared with the mentor
  
- Installed Development version of ns3 using bake.
+ * Installed Development version of ns3 using bake.
  
- Went through the implementation of RIO in ns2
+ * Went through the implementation of RIO in ns2
 
 ### Week 4 (20th March to 26th March)
  
- Went through the ns-3 implementation of RED
+ * Went through the ns-3 implementation of RED
 
- Added header file rio-queue-disc.h
+ * Added header file rio-queue-disc.h
  
- Variables that are specific to RIO are added in the header file.
+ * Variables that are specific to RIO are added in the header file.
 
 ### Week 5 (27th March to 2nd April)
  
- Started Implementing the ns-3 RIO code(rio-queue-disc.cc)
+ * Started Implementing the ns-3 RIO code(rio-queue-disc.cc)
  
- Met with Mentor to clear related doubts.
+ * Met with Mentor to clear related doubts.
  
- To classify as In or Out, tried using avg method suggested.
+ * To classify as In or Out, tried using avg method suggested in the paper.
 
 ### Week 6 (3rd April to 9th April)
 
- Finished Implementation of the rio-queue-disc.cc file
+ * Finished Implementation of the rio-queue-disc.cc file
  
- Met mentors to make changes to InOrout method.
+ * Met mentors to make changes to InOrout method.
 
- Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
+ * Mentors suggested to implement InorOut method using DSCP field instead of moving avg method suggested in the paper.
 
  
 ### Week 7 (10 April to 18th April)
 
-Implemented In or Out method using DSCP
+ * Implemented In or Out method using DSCP
 
-Cleaned up the code, cleared some bugs.
+ * Cleaned up the code, cleared some bugs.
 
-Added rio-test-suite, with 4 test cases 
+ * Added rio-test-suite, with 4 test cases 
 
-Added rio-example.cc, an example file
+ * Added rio-example.cc, an example file
 
-Added rio.rst
+ * Added rio.rst
 
 
 
