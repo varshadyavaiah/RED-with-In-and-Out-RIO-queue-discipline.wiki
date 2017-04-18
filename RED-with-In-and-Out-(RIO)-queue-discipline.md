@@ -1,5 +1,4 @@
 
-Welcome to the RED-with-In-and-Out-RIO-queue-discipline wiki!
 
 ## Project Overview
 1.**Project** : Implementation of RIO in ns3
